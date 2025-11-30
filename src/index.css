@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-muji-bg text-muji-text;
+  }
+}
+
+/* Custom scrollbar for webkit if needed, but keeping it simple for now */
